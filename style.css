@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+      --textBlue: hsl(227, 52%, 30%);
+      --textGreen: hsl(115, 38%, 52%);
+      --textOrange: hsl(23, 84%, 55%);
+      --lightBlue: hsl(227, 100%, 93%);
+      --lightGreen: hsl(83, 53%, 62%);
+      --lightPink: hsl(281, 100%, 86%);
+      --lightOrange: hsl(23, 84%, 63%);
+      --logoRed: hsl(359, 62%, 48%);
+      --buttonYellow: hsl(50, 87%, 61%);
+      --buttonYellowHover: hsl(50, 87%, 40%);
+      --buttonGreen: hsl(81, 64%, 53%);
+      --buttonGreenHover: hsl(81, 64%, 35%);
+    }
+
+    body { font-family: 'Quicksand', sans-serif; }
+    h1, h2, h3 { font-family: 'Baloo 2', cursive; }
+      .bg-lightBlue { background-color: var(--lightBlue); }
+    .bg-lightGreen { background-color: var(--lightGreen); }
+    .bg-lightOrange { background-color: var(--lightOrange); }
+    .text-blueCustom { color: var(--textBlue); }
+    .text-greenCustom { color: var(--textGreen); }
+    .text-orangeCustom { color: var(--textOrange); }
+    .btn-yellow { background-color: var(--buttonYellow); }
+    .btn-yellow:hover { background-color: var(--buttonYellowHover); }
+    .btn-green { background-color: var(--buttonGreen); }
+    .btn-green:hover { background-color: var(--buttonGreenHover); }

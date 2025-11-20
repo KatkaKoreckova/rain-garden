@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Garden</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-black font-sans">
+<!-- Navbar -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+  <div class="w-4/5 mx-auto flex justify-between items-center py-4">
+    <!-- Logo / Site Name -->
+    <a href="" class="text-[#166337] font-bold text-2xl">School Garden</a>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex space-x-8 text-black font-medium">
+      <a href="" class="hover:text-[#166337] transition-colors">Home</a>
+      <a href="#info" class="hover:text-[#166337] transition-colors">Rain Garden</a>
+      <a href="#gallery" class="hover:text-[#166337] transition-colors">Gallery</a>
+      <a href="#activities" class="hover:text-[#166337] transition-colors">Activities</a>
+      <a href="#sponsors" class="hover:text-[#166337] transition-colors">Sponsors</a>
+    </nav>
+
+    <!-- Mobile Hamburger -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-black focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <nav id="mobile-menu" class="hidden md:hidden bg-white w-full shadow-md">
+    <ul class="flex flex-col items-center space-y-4 py-4">
+      <li><a href="" class="text-black hover:text-[#166337] transition-colors">Home</a></li>
+      <li><a href="#info" class="text-black hover:text-[#166337] transition-colors">Rain Garden</a></li>
+      <li><a href="#gallery" class="text-black hover:text-[#166337] transition-colors">Gallery</a></li>
+      <li><a href="#activities" class="text-black hover:text-[#166337] transition-colors">Activities</a></li>
+      <li><a href="#sponsors" class="text-black hover:text-[#166337] transition-colors">Sponsors</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- Hero Section -->
+  <section class="flex justify-center py-16">
+    <div class="w-4/5 md:w-3/4 bg-[#166337] rounded-3xl p-12 text-center relative overflow-hidden">
+      <!-- Illustration placeholder -->
+      <div class="absolute inset-0 opacity-20">
+        <img src="your-building-floral.png" alt="Building with floral overlay" class="w-full h-full object-cover rounded-3xl">
+      </div>
+      <h1 class="text-white text-4xl md:text-6xl font-bold relative z-10">Welcome to Our School Garden</h1>
+      <p class="text-[#fdde03] mt-4 text-lg md:text-xl relative z-10">Learning, Growing, and Connecting with Nature</p>
+    </div>
+  </section>
+
+  <!-- Info Section -->
+  <section class="flex justify-center py-16 bg-gray-100">
+    <div class="w-4/5 md:w-3/4 bg-white rounded-3xl p-12 shadow-lg">
+      <h2 class="text-3xl font-bold text-[#166337] mb-6">What is a Rain Garden?</h2>
+      <p class="text-black text-lg">
+        A rain garden is a planted depression that allows rainwater runoff from roofs, driveways, 
+        and other surfaces to be absorbed. This helps reduce pollution, manage stormwater, 
+        and create a beautiful natural space for learning and recreation.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section class="flex justify-center py-16">
+    <div class="w-4/5 md:w-3/4 bg-[#fdde03] rounded-3xl p-12 shadow-lg">
+      <h2 class="text-3xl font-bold text-[#166337] mb-6 text-center">Gallery</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <img src="gallery1.jpg" alt="Gallery 1" class="w-full bg-pink-500 h-48 object-cover rounded-xl">
+        <img src="gallery2.jpg" alt="Gallery 2" class="w-full bg-pink-500 h-48 object-cover rounded-xl">
+        <img src="gallery3.jpg" alt="Gallery 3" class="w-full bg-pink-500 h-48 object-cover rounded-xl">
+        <!-- Add more images as needed -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities Section -->
+  <!-- Activities Section -->
+<section id="activities" class="flex flex-col items-center py-16 bg-gray-100 space-y-16">
+  <!-- Activity 1 -->
+  <div class="w-4/5 md:w-3/4 bg-white rounded-3xl shadow-lg overflow-hidden">
+    <div class="p-8">
+      <h3 class="text-3xl font-bold text-[#166337] mb-4">Planting Native Flowers</h3>
+      <p class="text-black text-lg mb-6">
+        Students help plant native flowers and trees to attract pollinators and enhance biodiversity.
+      </p>
+    </div>
+    <!-- Gallery -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+      <img src="activity1-img1.jpg" alt="Planting 1" class="w-full h-48 object-cover">
+      <img src="activity1-img2.jpg" alt="Planting 2" class="w-full h-48 object-cover">
+      <img src="activity1-img3.jpg" alt="Planting 3" class="w-full h-48 object-cover">
+    </div>
+  </div>
+
+  <!-- Activity 2 -->
+  <div class="w-4/5 md:w-3/4 bg-white rounded-3xl shadow-lg overflow-hidden">
+    <div class="p-8">
+      <h3 class="text-3xl font-bold text-[#166337] mb-4">Creating Composting Stations</h3>
+      <p class="text-black text-lg mb-6">
+        We build composting stations to recycle garden waste and teach sustainable practices.
+      </p>
+    </div>
+    <!-- Gallery -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+      <img src="activity2-img1.jpg" alt="Composting 1" class="w-full h-48 object-cover">
+      <img src="activity2-img2.jpg" alt="Composting 2" class="w-full h-48 object-cover">
+      <img src="activity2-img3.jpg" alt="Composting 3" class="w-full h-48 object-cover">
+    </div>
+  </div>
+
+  <!-- Activity 3 -->
+  <div class="w-4/5 md:w-3/4 bg-white rounded-3xl shadow-lg overflow-hidden">
+    <div class="p-8">
+      <h3 class="text-3xl font-bold text-[#166337] mb-4">Learning About Pollinators</h3>
+      <p class="text-black text-lg mb-6">
+        Students explore the world of bees, butterflies, and other pollinators in our garden.
+      </p>
+    </div>
+    <!-- Gallery -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+      <img src="activity3-img1.jpg" alt="Pollinators 1" class="w-full h-48 object-cover">
+      <img src="activity3-img2.jpg" alt="Pollinators 2" class="w-full h-48 object-cover">
+      <img src="activity3-img3.jpg" alt="Pollinators 3" class="w-full h-48 object-cover">
+    </div>
+  </div>
+
+  <!-- Add more activities as needed -->
+</section>
+
+
+  <!-- Sponsors Section -->
+  <section class="flex justify-center py-16">
+    <div class="w-4/5 md:w-3/4 bg-[#166337] rounded-3xl p-12 shadow-lg text-white text-center">
+      <h2 class="text-3xl font-bold mb-6">Our Sponsors</h2>
+      <div class="flex flex-wrap justify-center gap-8">
+        <img src="sponsor1.png" alt="Sponsor 1" class="h-16 bg-pink-500 object-contain">
+        <img src="sponsor2.png" alt="Sponsor 2" class="h-16 bg-pink-500 object-contain">
+        <img src="sponsor3.png" alt="Sponsor 3" class="h-16 bg-pink-500 object-contain">
+        <!-- Add more sponsors as needed -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-8 bg-black text-white text-center">
+    &copy; 2025 School Garden. All rights reserved.
+  </footer>
+<!-- Navbar Script -->
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+
+  btn.addEventListener('click', () => {
+    menu.classList.toggle('hidden');
+  });
+</script>
+</body>
+</html>
